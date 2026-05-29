@@ -1,0 +1,26 @@
+{
+  "physics": {
+    "battery_range_km": 240,
+    "charge_minutes": 25,
+    "speed_kmph": 60
+  },
+  "routes": [
+    {
+      "id": "blr-kochi",
+      "nodes": [
+        { "id": "Bengaluru", "distance_from_start_km": 0,   "is_station": false },
+        { "id": "A",         "distance_from_start_km": 100, "is_station": true, "chargers": 1 },
+        { "id": "B",         "distance_from_start_km": 220, "is_station": true, "chargers": 1 },
+        { "id": "C",         "distance_from_start_km": 320, "is_station": true, "chargers": 1 },
+        { "id": "D",         "distance_from_start_km": 440, "is_station": true, "chargers": 1 },
+        { "id": "Kochi",     "distance_from_start_km": 540, "is_station": false }
+      ]
+    }
+  ],
+  "operators": [
+    { "id": "kpn",      "name": "KPN",      "priority": 1.0 },
+    { "id": "freshbus", "name": "Freshbus", "priority": 1.0 },
+    { "id": "flixbus",  "name": "Flixbus",  "priority": 1.0 }
+  ],
+  "weights": { "individual": 1.0, "operator": 1.0, "overall": 1.0 }
+}
